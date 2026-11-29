@@ -1,0 +1,54 @@
+﻿Call ID,Start Time,End Time,Transcript
+CALL-01,00:00:00.000,00:00:08.000,"ABC Bank here. Can you quote one million euros against Danish krona for settlement on Thursday, the 12th of November?"
+CALL-01,00:00:09.000,00:00:18.000,Nordhaven markets. I can sell you one million euros at 7.4610 Danish krona per euro. Value the 12th.
+CALL-01,00:00:19.000,00:00:27.000,"Done. ABC Bank buys one million euros against Danish krona at 7.4610, settling on the 12th of November."
+CALL-01,00:00:27.000,00:00:33.740,of November.
+CALL-02,00:00:00.000,00:00:05.600,ABC bank here. I'm looking to sell 2 million U.S. dollars against Danish
+CALL-02,00:00:05.600,00:00:12.200,kroner for the 12th of November. Fjord Bridge Capital. We can buy 2 million
+CALL-02,00:00:12.200,00:00:21.720,dollars at 6.4750 Danish kroner per dollar. Value the 12th. Agreed. ABC bank
+CALL-02,00:00:21.720,00:00:27.320,sells 2 million U.S. dollars against Danish kroner at 6.4750 settling on
+CALL-02,00:00:27.320,00:00:29.800,the 12th of November.
+CALL-02,00:00:29.800,00:00:31.640,Confirmed.
+CALL-02,00:00:31.640,00:00:34.880,Fjordbridge buys $2 million on those terms.
+CALL-03,00:00:00.000,00:00:06.000,ABC Bank here can you quote 1 million euros against Danish krona for the 13th
+CALL-03,00:00:06.000,00:00:14.760,of November Nord Haven markets for 1 million euros I can offer 7.46 to 0
+CALL-03,00:00:14.760,00:00:22.640,"before we agree make that 1 million 500,000 euros same settlement date can"
+CALL-03,00:00:22.640,00:00:25.000,Can you quote again?
+CALL-03,00:00:25.000,00:00:34.000,"For 1,500,000 euros, I can sell at 7.4625 Danish krona per euro, value the 13th."
+CALL-03,00:00:34.000,00:00:35.000,Done.
+CALL-03,00:00:35.000,00:00:45.520,"ABC Bank buys 1,500,000 euros at 7.4625 Danish krona per euro, settling on the 13th of November."
+CALL-03,00:00:45.520,00:00:48.000,confirmed at the revised amount and rate.
+CALL-04,00:00:00.000,00:00:02.000,ABC Bank here.
+CALL-04,00:00:02.000,00:00:08.000,Please quote 5 million euros against Danish kroner for settlement on the 12th of November.
+CALL-04,00:00:08.000,00:00:10.000,Furedbridge Capital.
+CALL-04,00:00:10.000,00:00:19.000,"I can sell you 5 million euros at 7.4600 Danish kroner per euro, value the 12th."
+CALL-04,00:00:19.000,00:00:21.000,Agreed.
+CALL-04,00:00:21.000,00:00:29.000,"ABC Bank buys 5 million euros at 7.4600 Danish kroner per euro, settling on the 12th of November."
+CALL-04,00:00:29.000,00:00:35.000,Confirmed. Five million euros on those terms.
+CALL-05,00:00:00.000,00:00:09.000,"ABC Bank here. Can you quote £750,000 against Danish krona for the 13th of November?"
+CALL-05,00:00:09.000,00:00:20.000,"Larkspur FX. I can sell you £750,000 at £8.5600 Danish krona per pound. Value the 13th."
+CALL-05,00:00:20.000,00:00:22.000,Done!
+CALL-05,00:00:22.000,00:00:32.000,"ABC Bank buys 750,000 British pounds at 8.5600 Danish krona per pound, settling on 13 November."
+CALL-05,00:00:32.000,00:00:36.000,Larkspur confirms the trade on those terms.
+CALL-06,00:00:00.000,00:00:05.040,"ABC Bank here. Can you buy US$900,000 from us against Danish"
+CALL-06,00:00:05.040,00:00:06.800,Kroner for 13 November?
+CALL-06,00:00:06.800,00:00:13.920,"Nordhaven markets. Yes, at US$6.4800 Danish Kroner per dollar, value the 13th."
+CALL-06,00:00:13.920,00:00:20.720,"Agreed. ABC Bank sells US$900,000 at US$6.4800 Danish Kroner per dollar,"
+CALL-06,00:00:20.720,00:00:22.400,settling on 13 November.
+CALL-06,00:00:22.400,00:00:26.320,"Confirmed. That's one trade for $900,000."
+CALL-07,00:00:00.000,00:00:06.800,abc bank here please quote 600 000 euros against danish krona for the 12th of november meridian key
+CALL-07,00:00:06.800,00:00:16.960,bank we can sell 600 000 euros at 7.4630 danish krona per euro value the 12th done abc bank by
+CALL-07,00:00:16.960,00:00:24.960,600 000 euros at 7.4630 danish krona per euro settling on the 12th of november confirmed meridian
+CALL-07,00:00:24.960,00:00:28.240,"key cells use 600,000 euros on those terms."
+CALL-08,00:00:00.000,00:00:07.440,"abc bank here can you quote us 1,250,000 us dollars against danish kronor for the 12th of november"
+CALL-08,00:00:07.440,00:00:18.080,"cured bridge capital i can sell 1,250,000 at 6.49 0 0 danish kronor per dollar value the 12th"
+CALL-08,00:00:18.080,00:00:25.760,"agreed abc bank buys 1,250,000 us dollars at 6.49 0 0 danish kronor per dollar"
+CALL-08,00:00:25.760,00:00:28.000,settling on the 12th of november confirmed
+CALL-09,00:00:00.000,00:00:08.400,meridian key bank i can buy 400 000 british pounds from you against danish krona at 8.55 50 danish
+CALL-09,00:00:08.400,00:00:15.680,krona per pound for the 13th of november understood from abc bank side we sell 400 000 british
+CALL-09,00:00:15.680,00:00:24.400,pounds against danish krona at 8.55 50 settling on the 13th of november agreed confirmed meridian
+CALL-09,00:00:24.400,00:00:26.520,key buys the pounds on those terms.
+CALL-10,00:00:00.000,00:00:07.280,"ABC bank here can you buy 1,800,000 euros from us against danish kroner value the 12th of november"
+CALL-10,00:00:07.280,00:00:14.960,nord haven markets i can buy that amount at 7.4615 danish kroner per euro value the 12th done
+CALL-10,00:00:15.840,00:00:22.960,"abc bank sells 1,800,000 euros against danish kroner at 7.4615 settling on the 12th of november"
+CALL-10,00:00:22.960,00:00:26.400,confirmed nord haven buys the euros on those terms

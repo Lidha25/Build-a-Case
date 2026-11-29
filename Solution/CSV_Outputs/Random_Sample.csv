@@ -1,0 +1,5 @@
+﻿Draw Order,Call ID,Seed,Selection Method
+1,CALL-04,9774b51dc52517fc,Python random.Random(seed).sample without replacement
+2,CALL-03,9774b51dc52517fc,Python random.Random(seed).sample without replacement
+3,CALL-09,9774b51dc52517fc,Python random.Random(seed).sample without replacement
+4,CALL-10,9774b51dc52517fc,Python random.Random(seed).sample without replacement

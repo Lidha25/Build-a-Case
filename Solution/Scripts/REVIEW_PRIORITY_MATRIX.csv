@@ -1,0 +1,9 @@
+﻿Matrix ID,Issue type,Policy rules,Priority,Trigger,Reason,Selection decision
+P01,Incorrect booked terms,2,High,Final agreed terms differ from the booking.,"Wrong currency, direction, amount, rate or date can distort exposure or settlement.",Select
+P02,Unapproved counterparty,3,Critical,Identified counterparty is absent from the complete approved list.,Trading with an unapproved party falls outside permitted counterparties.,Select
+P03,Duplicate booking,4,High,More than one ticket books the single confirmed trade.,Duplicate records overstate exposure and can cause excess settlement.,Select
+P04,Missing booking,4,High,A confirmed trade has zero tickets in the complete extract.,An agreed exposure is omitted from the bank records.,Select
+P05,Unclear material evidence,"1,2,3",Further Review,"An unclear final term, counterparty identity or confirmation could change the conclusion.",Replay can distinguish an underlying trade issue from speech recognition error.,Select
+P06,Supported conduct or channel concern,"5,6",High,Specific evidence suggests misconduct or dealing through an unapproved channel.,Conduct and recording control failures require investigation.,Select
+P07,Supported dealing-limit concern,7,High,Available authority/capacity and approval evidence indicate an unauthorised limit exceedance.,An unauthorised trade can expose the bank beyond approved limits.,Select
+P08,Routine or insufficient evidence,1-7,Routine,"No supported issue or material replay uncertainty, or absent control records alone.",Record missing evidence without inferring compliance or a breach.,Do not select
